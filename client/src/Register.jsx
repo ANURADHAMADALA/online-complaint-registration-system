@@ -49,28 +49,36 @@ function Register() {
 
         <input
           name="name"
+          value={user.name}
           placeholder="Enter Full Name"
           onChange={handleChange}
         />
 
+
         <input
           name="email"
+          value={user.email}
           placeholder="Enter Email"
           onChange={handleChange}
         />
 
+
         <input
           name="password"
+          value={user.password}
           type="password"
           placeholder="Enter Password"
           onChange={handleChange}
         />
 
+
         <input
           name="mobile"
+          value={user.mobile}
           placeholder="Enter Mobile Number"
           onChange={handleChange}
         />
+
 
         <button onClick={handleRegister}>
           Register
